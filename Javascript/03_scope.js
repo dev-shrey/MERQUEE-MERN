@@ -7,8 +7,6 @@
 // 1. Global Scope
 // 2. Function Scope
 // 3. Block Scope
-// 4. Lexical Scope
-// 5. Scope Chain
 
 
 
